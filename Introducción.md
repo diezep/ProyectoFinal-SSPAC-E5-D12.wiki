@@ -39,3 +39,34 @@ En este caso al que le vamos a dar importancia es al MIPS 32 ya que es de lo que
 > * Mux 2-1.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/MIPS_Architecture_%28Pipelined%29.svg/1920px-MIPS_Architecture_%28Pipelined%29.svg.png)
+
+## **Set de instrucciones**
+**El set de instrucciones cuenta con una extensa cantidad de instrucciones con funciones diferentes, dentro de esto las más importantes que se encuentran son:**
+* 21 instrucciones aritméticas.
+* 8 instrucciones lógicas.
+* 8 instrucciones para la manipulación de bits.
+* 12 instrucciones de comparación.
+* 25 instrucciones de salto y branch.
+* 15 instrucciones de carga.
+* 10 instrucciones de almacenamiento.
+* 8 instrucciones de desplazamiento.
+
+**Además de las que se mostró anteriormente existen una gran cantidad de instrucciones más, pero en la que nos centraremos más detenidamente son en las instrucciones que implementaremos en nuestro diseño que son:**
+
+**Tipo R:**
+* **ADD:** Esta instrucción es la suma aritmética de RS con RT que al final se guarda en la dirección de RD.
+>>> **RD<-RS + RT**
+* **SUB:** Esta instrucción es la resta aritmética de RS con RT que al final se guarda en la dirección RD. 
+>>> **RD<-RS - RT**
+* **MULT:** Esta instrucción es para realizar una multiplicación aritmética de RS con RT y la palabra de 32 bits de orden inferior se guarda en el registro especial LO y el de orden superior en HI. 
+>>> **(HI,LO)<-RS * RT**
+* **DIV:** Esta instrucción es la división aritmética de RS con RT y el cociente se guarda en el registro especial LO y el residuo en HI.
+>>> **(HI,LO)<-RS / RT**
+* **OR:** Esta instrucción es la operación lógica OR de RS con RT que al final se guarda en la dirección RD. 
+>>> **RD<- RS or RT**
+* **AND:** Esta instrucción es la operación lógica AND de RS con RT que al final se guarda en la dirección RD.  
+>>> **RD<- RS and RT**
+* **SLT:** Esta instrucción es para realizar una comparación entre RS y RT para poder demostrar si RS es menor a RT, si esto ocurre el resultado será 1 en caso contrario el resultado será 0 y se guardará en la dirección RD.  
+>>> **RD<- RS < RT**
+
+**Tipo I:**
