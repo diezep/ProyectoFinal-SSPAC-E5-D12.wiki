@@ -91,3 +91,13 @@ En este caso al que le vamos a dar importancia es al MIPS 32 ya que es de lo que
 >>> **IF RS!=RT THEN BRANCH**
 * **BGTZ:** Esta instrucción observa que RS sea mayor a 0 entonces se bifurca a la dirección de destino efectiva después de que se ejecuta la instrucción en la ranura de retardo.
 >>> **IF RS>0 THEN BRANCH**
+
+**Tipo J:**
+* **J:** Ejecuta la instrucción que sigue al salto, en la ranura de retardo, antes de ejecutar el salto en sí.
+
+**Como lo observamos anteriormente las instrucciones se dividen por tipos que son:**
+* **Tipo R:** Este tipo ejecuta operaciones lógicas y aritméticas.
+* **Tipo I:** Este tipo transfiere datos entre registros, lleva en ejecución las operaciones inmediatas aritméticas y lógicas, además de que se encarga de hacer branches.
+* **Tipo J:** Este tipo realiza saltos entre instrucciones.
+
+**Sus 32 bits se dividen dependiendo del tipo de instrucción de manera distinta:**
