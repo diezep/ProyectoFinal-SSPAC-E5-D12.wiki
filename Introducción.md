@@ -101,3 +101,18 @@ En este caso al que le vamos a dar importancia es al MIPS 32 ya que es de lo que
 * **Tipo J:** Este tipo realiza saltos entre instrucciones.
 
 **Sus 32 bits se dividen dependiendo del tipo de instrucción de manera distinta:**
+
+**Tipo R:**
+|  **OP**  |  **RS**  |  **RT**  |  **RD**  |  **SHAMT**  |  **FUNCT**  | 
+|------|------|------|------|---------|---------|
+|6 bits|5 bits|5 bits|5 bits| 5 bits  |  6 bits |
+
+**Tipo I:**
+|  **OP**  |  **RS**  |  **RT**  |  **ADDRESS/IMMEDIATE**  | 
+|------|------|------|-------|
+|6 bits|5 bits|5 bits|16 bits|
+
+**Tipo J:**
+|  **OP**  |  **TARGET ADDRESS**  | 
+|------|------|
+|6 bits|26 bits|
