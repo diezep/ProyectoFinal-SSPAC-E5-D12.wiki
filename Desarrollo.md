@@ -1,5 +1,5 @@
 En esta parte trabajaremos por dos fases, a continuación dándole clic a cada fase te llevara a la fase que deseas y en ella se mostrara todo el desarrollo que estuvo implicado:
 
-[Fase 1](Fase 1)
+[Fase 1](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/wiki/Fase-1#tipo-r)
 
 [Fase 2](Fase 2)
