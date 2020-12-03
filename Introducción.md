@@ -68,5 +68,26 @@ En este caso al que le vamos a dar importancia es al MIPS 32 ya que es de lo que
 >>> **RD<- RS and RT**
 * **SLT:** Esta instrucción es para realizar una comparación entre RS y RT para poder demostrar si RS es menor a RT, si esto ocurre el resultado será 1 en caso contrario el resultado será 0 y se guardará en la dirección RD.  
 >>> **RD<- RS < RT**
+* **NOP:** Esta instrucción significa que no se realiza ninguna operación.   
 
 **Tipo I:**
+* **ADDI:** Esta instrucción es para realizar la suma aritmética pero de manera inmediata.
+>>> **RT<-RS + IMMEDIATE**
+* **SUBI:** Esta instrucción es para realizar la resta aritmética pero de manera inmediata.
+>>> **RT<-RS - IMMEDIATE**
+* **ORI:** Esta instrucción es para realizar la operación lógica or pero de manera inmediata.
+>>> **RT<-RS or IMMEDIATE**
+* **ANDI:**  Esta instrucción es para realizar la operación lógica and pero de manera inmediata.
+>>> **RT<-RS and ZERO_EXTEND(IMMEDIATE)**
+* **LW:** Esta instrucción es para cargar una palabra de la memoria como valor con signo.
+>>> **RT<- MEMORY[BASE+OFFSET]**
+* **SW:** Esta instrucción es para almacenar una palabra en la memoria.
+>>> **MEMORY[BASE+OFFSET]<-RT**
+* **SLTI:** Esta instrucción es para registrar el resultado de una comparación menor que con una constante.
+>>> **RT<-RS and SIGN_EXTEND(IMMEDIATE)**
+* **BEQ:** Esta instrucción compara que RS y RT sean iguales entonces se bifurca a la dirección de destino efectiva después de que se ejecuta la instrucción en la ranura de retardo.
+>>> **IF RS=RT THEN BRANCH**
+* **BNE:** Esta instrucción compara que RS y RT no sean iguales entonces se bifurca a la dirección de destino efectiva después de que se ejecuta la instrucción en la ranura de retardo.
+>>> **IF RS!=RT THEN BRANCH**
+* **BGTZ:** Esta instrucción observa que RS sea mayor a 0 entonces se bifurca a la dirección de destino efectiva después de que se ejecuta la instrucción en la ranura de retardo.
+>>> **IF RS>0 THEN BRANCH**
