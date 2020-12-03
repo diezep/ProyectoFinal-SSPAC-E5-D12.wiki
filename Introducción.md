@@ -1,4 +1,3 @@
-# **Introducción**
 ## **MIPS**
 Mips (Microprocessor without Interlocked Pipeline Stages) desarrollado por MIPS Computer Systems que después de un tiempo pasó a llamarse MIPS technologies  y que después fue vendida a Imagination technologies.
 
