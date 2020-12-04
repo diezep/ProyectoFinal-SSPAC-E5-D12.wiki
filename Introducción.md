@@ -53,7 +53,7 @@ En este caso al que le vamos a dar importancia es al MIPS 32 ya que es de lo que
 
 **Además de las que se mostró anteriormente existen una gran cantidad de instrucciones más, pero en la que nos centraremos más detenidamente son en las instrucciones que implementaremos en nuestro diseño que son:**
 
-**Tipo R:**
+### **Tipo R:**
 * **ADD:** Esta instrucción es la suma aritmética de RS con RT que al final se guarda en la dirección de RD.
 >>> **RD<-RS + RT**
 * **SUB:** Esta instrucción es la resta aritmética de RS con RT que al final se guarda en la dirección RD. 
@@ -70,7 +70,7 @@ En este caso al que le vamos a dar importancia es al MIPS 32 ya que es de lo que
 >>> **RD<- RS < RT**
 * **NOP:** Esta instrucción significa que no se realiza ninguna operación.   
 
-**Tipo I:**
+### **Tipo I:**
 * **ADDI:** Esta instrucción es para realizar la suma aritmética pero de manera inmediata.
 >>> **RT<-RS + IMMEDIATE**
 * **SUBI:** Esta instrucción es para realizar la resta aritmética pero de manera inmediata.
@@ -92,7 +92,7 @@ En este caso al que le vamos a dar importancia es al MIPS 32 ya que es de lo que
 * **BGTZ:** Esta instrucción observa que RS sea mayor a 0 entonces se bifurca a la dirección de destino efectiva después de que se ejecuta la instrucción en la ranura de retardo.
 >>> **IF RS>0 THEN BRANCH**
 
-**Tipo J:**
+### **Tipo J:**
 * **J:** Ejecuta la instrucción que sigue al salto, en la ranura de retardo, antes de ejecutar el salto en sí.
 
 **Como lo observamos anteriormente las instrucciones se dividen por tipos que son:**
@@ -101,7 +101,7 @@ En este caso al que le vamos a dar importancia es al MIPS 32 ya que es de lo que
 * **Tipo J:** Este tipo realiza saltos entre instrucciones.
 
 **Sus 32 bits se dividen dependiendo del tipo de instrucción de manera distinta:**
-
+## Formatos de instrucciones
 **Tipo R:**
 |  **OP**  |  **RS**  |  **RT**  |  **RD**  |  **SHAMT**  |  **FUNCT**  | 
 |------|------|------|------|---------|---------|
