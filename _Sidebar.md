@@ -4,7 +4,7 @@
 * [Características generales](#características-generales)
 * [Elementos](#elementos)
 * [Set de instrucciones](#set-de-instrucciones)
-
+* [Formatos de instrucciones](#formatos-de-instrucciones)
 ## [Objetivos](Objetivos)
 
 ## [Desarrollo](Desarrollo)
