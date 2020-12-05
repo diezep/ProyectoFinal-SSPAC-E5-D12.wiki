@@ -1,6 +1,6 @@
 ###  **INTRODUCCIÓN Y OBJETIVOS**
 
-El objetivo que queremos cumplir en esta fase es que nuestro diseño pueda hacer las instrucciones tipo R que queremos, para ello tuvimos que agregar varias cosas a nuestro diseño que fueron muy importantes, algunas no se utilizan todavía por lo de que son algunas para instrucciones tipo I pero aun así fuimos conectándolas por el escaso de tiempo que tenemos por el fin de semestre y además por que para hacer el diseño e irnos guiando usamos la imagen que la mostraremos a continuación, ya que esto nos ayuda para intuirnos que módulos nuevos íbamos a realizar, que cambios iban a sufrir algunas cosas de nuestro diseño con el que iniciamos, ya que algunos módulos ya los teníamos por practicas pasadas pero para esta fase ocuparon algunas cambios, las conexiones, funcionamiento como tal del programa para todo esto nos ayudo.
+El objetivo que queremos cumplir en esta fase es que nuestro diseño pueda hacer las instrucciones tipo R que queremos, para ello tuvimos que agregar varias cosas a nuestro diseño que fueron muy importantes, algunas no se utilizan todavía por lo de que son algunas para otro tipo de instrucción pero aun así fuimos conectándolas por el escaso de tiempo que tenemos por el fin de semestre y además por que para hacer el diseño e irnos guiando usamos la imagen que la mostraremos a continuación, ya que esto nos ayuda para intuirnos que módulos nuevos íbamos a realizar, que cambios iban a sufrir algunas cosas de nuestro diseño con el que iniciamos, ya que algunos módulos ya los teníamos por practicas pasadas pero para esta fase ocuparon algunas cambios, las conexiones, funcionamiento como tal del programa para todo esto nos ayudo.
 
 ![](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/Images/DATAPATH%20R.png?raw=true)
 
@@ -69,7 +69,21 @@ Este modulo tiene 2 entradas, una para el reloj y otra de 32 bits donde recibir�
 
 Aquí esta como se vería el código:
 
-[Program Counter]()
+[Program Counter](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/pc.v)
+
+### **ADDER**
+Este es el Adder que nos va a permitir que PC vaya aumentando de 4 en 4 ya que lo que va a hacer es recibir en su unica entrada lo que valga PC que por eso definimos que valga 0 desde un inicio para que lo que valga pc sume los 4 que van a estar indicados en el Adder y ahora en la salida del Adder salga el valor de 4 el cual recorrerá hasta un Mux que dependiendo del selector decidirá que dejar pasar y entregar a lo que es la entrada del program counter.
+
+La entrada seria de 32 bits y una salida de 31 bits el cual saldrá siempre como lo hablamos anteriormente la suma de su entrada + 4.
+
+Aquí esta como se vería el código:
+
+[ADDER PC]()
+
+
+
+
+   
 
  
 
