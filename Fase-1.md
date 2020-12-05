@@ -1,16 +1,16 @@
 
 ## Tabla de contenido
-* [1. Introducción y objetivos](#introducciÓn-y-objetivos)
-* [2. Desarrollo](#desarrollo)
-  * [2.1 ALU Control](#alu-control)
-  * [2.2 ALU](#alu)
-  * [2.3 MUX 2-1](#mux2_1)
-  * [2.4 Banco de registros](#banco-de-registros)
-  * [2.5 Memoria de instrucciones](#memoria-de-instrucciones)
-  * [2.6 Program Counter (PC)](#program-counter-pc)
-  * [2.7 Adder](#adder)
-  * [2.8 Datapath Instrucciones R](#datapath-instrucciones-r)
-  * [2.9 TestBench Datapath R](#testbench-datapath-r)
+* [1. Introducción y objetivos](#1-introducción-y-objetivos)
+* [2. Desarrollo](#2-desarrollo)
+  * [2.1 ALU Control](#21-alu-control)
+  * [2.2 ALU](#22-alu)
+  * [2.3 MUX 2-1](#23-mux2_1)
+  * [2.4 Banco de registros](#24-banco-de-registros)
+  * [2.5 Memoria de instrucciones](#25-memoria-de-instrucciones)
+  * [2.6 Program Counter (PC)](#26-program-counter-pc)
+  * [2.7 Adder](#27-adder)
+  * [2.8 Datapath Instrucciones R](#28-datapath-instrucciones-r)
+  * [2.9 TestBench Datapath R](#29-testbench-datapath-r)
 ##  **1. Introducción y objetivos**
 
 El objetivo que queremos cumplir en esta fase es que nuestro diseño pueda hacer las instrucciones tipo R que queremos, para ello tuvimos que agregar varias cosas a nuestro diseño que fueron muy importantes, algunas no se utilizan todavía por lo de que son algunas para otro tipo de instrucción pero aun así fuimos conectándolas por el escaso de tiempo que tenemos por el fin de semestre y además por que para hacer el diseño e irnos guiando usamos la imagen que la mostraremos a continuación, ya que esto nos ayuda para intuirnos que módulos nuevos íbamos a realizar, que cambios iban a sufrir algunas cosas de nuestro diseño con el que iniciamos, ya que algunos módulos ya los teníamos por practicas pasadas pero para esta fase ocuparon algunas cambios, las conexiones, funcionamiento como tal del programa para todo esto nos ayudo.
@@ -223,7 +223,7 @@ end
 endmodule
 ```
 
-### **Program Counter (PC)**
+### 2.6 **Program Counter (PC)**
 Este modulo lo que se va a encargar de hacer es indicarle a la memoria de instrucciones la dirección que se va ejecutar por lo tanto la instrucción, por lo consiguiente este modulo solo va a recibir múltiplos de 4 como valores, por consiguiente debe establecerse que inicie en 0 y por cada x ciclo de reloj este ira cambiando de 4 en 4 para ir pasando de instrucciones, así que esta es la que le permitirá a la instrucción de memoria estar cambiando de dirección, aunque la pregunta aquí es ¿Cómo cambia de 4 en 4?, para eso requerimos del uso de un sumador que será del siguiente que describiremos.
 
 Este modulo tiene 2 entradas, una para el reloj y otra de 32 bits donde recibirá el nuevo valor de la dirección de la instrucción y su salida será de 32 bits también por que es donde se lo dirá a la memoria de instrucciones.
@@ -254,7 +254,7 @@ end
 endmodule
 ```
 
-### **Adder**
+### 2.7 **Adder**
 Este es el Adder que nos va a permitir que PC vaya aumentando de 4 en 4 ya que lo que va a hacer es recibir en su unica entrada lo que valga PC que por eso definimos que valga 0 desde un inicio para que lo que valga pc sume los 4 que van a estar indicados en el Adder y ahora en la salida del Adder salga el valor de 4 el cual recorrerá hasta un Mux que dependiendo del selector decidirá que dejar pasar y entregar a lo que es la entrada del program counter.
 
 La entrada seria de 32 bits y una salida de 31 bits el cual saldrá siempre como lo hablamos anteriormente la suma de su entrada + 4.
@@ -273,7 +273,7 @@ end
 endmodule
 ```
 
-### **Datapath instrucciones R**
+### 2.8 **Datapath instrucciones R**
 En este apartado no tiene mucho misterio solo unimos por instancias todos los módulos en sus respectivas conexiones, utilizando una gran cantidad de cables con sus buses respectivos del que se fueran a conectar, para así que todo funcione a la perfección, cabe recalcar que instanciamos también módulos que todavía no se usan para este tipo de instrucciones pero que en la siguiente fase los describiremos mas a detalle.
 
 Este modulo solo contiene una entrada que será la del reloj que nos servirá para verificar el funcionamiento de todo en el test bench.
@@ -421,7 +421,7 @@ addsl2 AdderSL2(
 endmodule
 ```
 
-### **TestBench Datapath R**
+### **2.9 TestBench Datapath R**
 En este test bench le estableceremos que el reloj valga 1 y que por cada 5 nanosegundos este valga 0 contralando el flujo de las instrucciones de nuestro diseño, además de que los valores que utilizaremos para el banco de registros y las instrucciones que adquirirá la memoria de instrucciones serán leídos por un $readmemb que se encargara de leer lo que esta introducidos en esos archivos y los mandara a la memoria del banco de registros y de la memoria de instrucciones.
 Link a [Test Bench Datapath R](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/test_datapath.v)
 
