@@ -12,5 +12,5 @@ El primero es la memoria de datos que este sufrirá 2 cambios considerables, uno
 El otro cambio que sufre es que ahora tendrá 512 espacios en memoria ahora pudiendo almacenar mas datos.
 el código quedaría así: 
 
-(Memoria de datos)[]
+[Memoria de datos](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/mem.v)
 
