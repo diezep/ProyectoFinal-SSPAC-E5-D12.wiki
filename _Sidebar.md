@@ -8,7 +8,7 @@
 ## [Objetivos](Objetivos)
 
 ## [Desarrollo](Desarrollo)
-* ### [Fase 1](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/wiki/Fase-1#tipo-r)
+* ### [Fase 1](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/wiki/Fase-1#introducci%C3%93n-y-objetivos)
   * [Instrucciones tipo R]()
 * ### [Fase 2](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/wiki/Fase-2#tipo-i-y-j)
   * [Instrucciones tipo I]()
