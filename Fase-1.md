@@ -48,5 +48,23 @@ Aquí están los códigos:
 [Mux2_1 [5 bits]](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/muxrdst.v)
 
 
+**Ahora en este apartado irán las nuevos módulos que se implementaron**
+
+### **Memoria de instrucciones**
+Una de la nuevas implementaciones que vamos a hacer en nuestro diseño es la incorporación de la memoria de instrucciones que como su nombre lo dice esta nos permitirá mandar las instrucciones que nuestro diseño va a implementar ya sea una suma con tales números en la dirección tal, esta es la que nos va a decir, pero para esto la memoria de instrucciones tiene características muy importantes, una de ellas es que tiene un ancho de entrada de 8 bits por lo que la memoria ira leyendo por cada dirección 8 bits, pero como nuestras instrucciones son de 32 bits entonces tenemos que hacer uso de la concatenación para que este pueda sacar los 32 bits de instrucción.
+
+Por lo consiguiente cada instrucción estará divida en 4 direcciones de memoria de 8 bits y para poder pasar de 1 instrucción a otra tendremos que hacer uso de otras cosas que se describirán mas adelante, para eso sirve el ciclo fetch.
+
+Como ya lo hablamos tiene un ancho de palabra de 8 bits la memoria y va a tener 512 espacios para las instrucciones, como por instrucción se utilizan 4 espacios esto significaría a que en total se podrían ejecutar 128 instrucciones, tiene una entrada de 8 bits que será la que nos indicara en que dirección de la entrada se tomara y una salida de 32 bits para las instrucciones ya concatenadas.
+
+Aquí esta como se vería el código:
+
+[Memoria de instrucciones]()
+
+### **Program Counter (PC)**
+
+
+ 
+
 
 
