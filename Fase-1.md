@@ -47,7 +47,7 @@ Tiene un ancho de palabra de 32 bits y 32 espacios, La entrada donde se escribir
 
 Aquí esta como se vería el código:
 
-[Banco de registros]()
+[Banco de registros](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/bank.v)
 
 
 ## **Ahora en este apartado irán las nuevos módulos que se implementaron**
@@ -81,16 +81,15 @@ Aquí esta como se vería el código:
 
 [ADDER PC](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/add.v)
 
+### **Datapath instrucciones R**
+En este apartado no tiene mucho misterio solo unimos por instancias todos los módulos en sus respectivas conexiones, utilizando una gran cantidad de cables con sus buses respectivos del que se fueran a conectar, para así que todo funcione a la perfección, cabe recalcar que instanciamos también módulos que todavía no se usan para este tipo de instrucciones pero que en la siguiente fase los describiremos mas a detalle.
 
+Este modulo solo contiene una entrada que será la del reloj que nos servirá para verificar el funcionamiento de todo en el test bench.
 
+Aquí esta como se vería el código:
 
+[Datapath instrucciones R]()
 
-
-   
 
  
-
  
-
-
-
