@@ -8,21 +8,6 @@ El objetivo que queremos cumplir en esta fase es que nuestro diseño pueda hacer
 
 Primero hablemos de los módulos que ya teníamos hechos pero sufrieron cambios que son casi todos exceptuando el banco de registros.
 
-### **Memoria de datos**
-El primero es la memoria de datos que este sufrirá 2 cambios considerables, uno es que se agrega otra entrada selectora que esta permitirá que ahora este separado por dos selectores lo de si puede leer y escribir, estas irán conectadas a nuestra unidad de control que es la que les dará valores para decirles que hace la memoria de datos.
-El otro cambio que sufre es que ahora tendrá 512 espacios en memoria ahora pudiendo almacenar mas datos.
-
-Aquí esta como se vería el código:
-
-[Memoria de datos](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/mem.v)
-
-### **Unidad de control**
-En este modulo los cambios que hicimos fueron agregarle mas salidas ya que por nuestro diseño hay varios mux2_1 que necesitan sus selectores que les digan cual dato dejar pasar es aquí donde la unidad de control entra en juego y dependiendo de las instrucciones que sean esta determinara que valores adquieren estos selectores.
-
-Aquí esta como se vería el código:
-
-[Unidad de control](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/UC.v)
-
 ### **ALU control**
 Lo único nuevo que se agregar en este modulo fue que agregamos mas instrucciones las cuales fueron el nop, multiplicación y división, a estas les estableceremos que dependiendo del código que venga en funct le va a mandar lo que representa esta operación en el selector de la ALU.
 
@@ -55,6 +40,14 @@ Aquí están los códigos:
 
 [Mux2_1 [5 bits]](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/muxrdst.v)
 
+### **Banco de registros**
+Este modulo no sufrió cambio alguno ya que su función es la misma, va a escribir y leer datos, le va a pasar a la ALU dos números que leerá la dirección en la memoria dependiendo de la instrucción, la dirección en la que se guardara será regulada por un Mux que es el que le dirá que dirección escribir lo que venga del write data que su valor provendrá de otro Mux que le dirá si tomar el resultado de la ALU o un numero de la memoria de datos.
+
+Tiene un ancho de palabra de 32 bits y 32 espacios, La entrada donde se escribirán los datos es 32 bits junto con las salidas, las entradas que leera el la dirección 1 y 2, además de la que le va a decir en que dirección se guardara lo que se vaya a escribir es de 5 bits y por ultimo su selector es de 1 bit.
+
+Aquí esta como se vería el código:
+
+[Banco de registros]()
 
 
 ## **Ahora en este apartado irán las nuevos módulos que se implementaron**
