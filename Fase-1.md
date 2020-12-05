@@ -6,7 +6,7 @@ El objetivo que queremos cumplir en esta fase es que nuestro diseño pueda hacer
 
 ## Desarrollo
 
-Primero hablemos de los módulos que ya teníamos hechos pero sufrieron cambios.
+Primero hablemos de los módulos que ya teníamos hechos pero sufrieron cambios que son casi todos exceptuando el banco de registros.
 
 ### **Memoria de datos**
 El primero es la memoria de datos que este sufrirá 2 cambios considerables, uno es que se agrega otra entrada selectora que esta permitirá que ahora este separado por dos selectores lo de si puede leer y escribir, estas irán conectadas a nuestra unidad de control que es la que les dará valores para decirles que hace la memoria de datos.
@@ -37,4 +37,16 @@ Aquí esta como se vería el código:
 
 [ALU]() 
  
+### **Mux2_1**
+En este diseño ocuparemos el uso de 4 multiplexores 2_1 que tres serán de 32 bits sus entradas exceptuando el selector y salidas, y solo uno será con entradas exceptuando al selector nuevamente y salida de 5 bits que este Mux es dependiendo del selector decide que entrada tomar de las 2 instrucciones y le diga al banco de registros donde se guardaran los datos.
+En cuestión de módulos solo usamos 2 que es el de 32bits y 5 ya que aunque sean 3 de 32 bits podemos instanciar este modulo 3 veces para así no tener que hacer otros 2 Mux mas, solo fijándonos bien en que conexiones debería de ir cada cosa.
+
+Aquí están los códigos:
+
+[Mux2_1 [32 bits]]()
+
+[Mux2_1 [5 bits]]()
+
+
+
 
