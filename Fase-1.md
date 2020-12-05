@@ -33,6 +33,14 @@ Aquí esta como se vería el código:
 ### **ALU**
 Como hablamos anteriormente se agregaron las instrucciones de nop, multiplicación y división, así que estableceremos que dependiendo del selector de la ALU le diga que operación hacer, la definiremos en un bloque always y para el nop como significa no operation le damos como instrucción que siempre que sea esta sea un 0 la salida, para la división y multiplicación que ya las habíamos manejado con anterioridad se utiliza el " * / " para poderlas definir.
 
+La lista de las instrucciones tipo R que realiza nuestra ALU son:
+* Suma
+* Resta
+* División
+* Multiplicación
+* SLT
+* NOP 
+
 Aquí esta como se vería el código:
 
 [ALU](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/alu.v) 
@@ -78,7 +86,9 @@ La entrada seria de 32 bits y una salida de 31 bits el cual saldrá siempre como
 
 Aquí esta como se vería el código:
 
-[ADDER PC]()
+[ADDER PC](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/add.v)
+
+
 
 
 
