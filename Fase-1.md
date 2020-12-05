@@ -90,6 +90,11 @@ Aquí esta como se vería el código:
 
 [Datapath instrucciones R](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/datapath.v)
 
+### **Test Bench Datapath R**
+En este test bench le estableceremos que el reloj valga 1 y que por cada 5 nanosegundos este valga 0 contralando el flujo de las instrucciones de nuestro diseño, además de que los valores que utilizaremos para el banco de registros y las instrucciones que adquirirá la memoria de instrucciones serán leídos por un $readmemb que se encargara de leer lo que esta introducidos en esos archivos y los mandara a la memoria del banco de registros y de la memoria de instrucciones.
 
+Aquí esta como se vería el código:
+
+[Test Bench Datapath R]()
  
  
