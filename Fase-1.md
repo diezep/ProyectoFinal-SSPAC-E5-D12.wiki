@@ -21,21 +21,21 @@ En este modulo los cambios que hicimos fueron agregarle mas salidas ya que por n
 
 Aquí esta como se vería el código:
 
-[Unidad de control]()
+[Unidad de control](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/UC.v)
 
 ### **ALU control**
 Lo único nuevo que se agregar en este modulo fue que agregamos mas instrucciones las cuales fueron el nop, multiplicación y división, a estas les estableceremos que dependiendo del código que venga en funct le va a mandar lo que representa esta operación en el selector de la ALU.
 
 Aquí esta como se vería el código:
 
-[ALU control]()
+[ALU control](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/aluc.v)
 
 ### **ALU**
 Como hablamos anteriormente se agregaron las instrucciones de nop, multiplicación y división, así que estableceremos que dependiendo del selector de la ALU le diga que operación hacer, la definiremos en un bloque always y para el nop como significa no operation le damos como instrucción que siempre que sea esta sea un 0 la salida, para la división y multiplicación que ya las habíamos manejado con anterioridad se utiliza el " * / " para poderlas definir.
 
 Aquí esta como se vería el código:
 
-[ALU]() 
+[ALU](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/alu.v) 
  
 ### **Mux2_1**
 En este diseño ocuparemos el uso de 4 multiplexores 2_1 que tres serán de 32 bits sus entradas exceptuando el selector y salidas, y solo uno será con entradas exceptuando al selector nuevamente y salida de 5 bits que este Mux es dependiendo del selector decide que entrada tomar de las 2 instrucciones y le diga al banco de registros donde se guardaran los datos.
@@ -43,9 +43,9 @@ En cuestión de módulos solo usamos 2 que es el de 32bits y 5 ya que aunque sea
 
 Aquí están los códigos:
 
-[Mux2_1 [32 bits]]()
+[Mux2_1 [32 bits]](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/mux2_1.v)
 
-[Mux2_1 [5 bits]]()
+[Mux2_1 [5 bits]](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/muxrdst.v)
 
 
 
