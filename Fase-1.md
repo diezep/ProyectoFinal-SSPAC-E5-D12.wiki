@@ -4,13 +4,37 @@ El objetivo que queremos cumplir en esta fase es que nuestro diseño pueda hacer
 
 ![](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/Images/DATAPATH%20R.png?raw=true)
 
-### Desarrollo
+## Desarrollo
 
-Primero hablemos de los modulos que ya teniamos hechos pero sufrieron cambios.
+Primero hablemos de los módulos que ya teníamos hechos pero sufrieron cambios.
 
-El primero es la memoria de datos que este sufrirá 2 cambios considerables, uno es que se agrega otra entrada selectora que esta permitira que ahora este separado por dos selectores lo de si puede leer y escribir, estas iran conectadas a nuestra unidad de control que es la que les dara valores para decirles que hace la memoria de datos.
+### **Memoria de datos**
+El primero es la memoria de datos que este sufrirá 2 cambios considerables, uno es que se agrega otra entrada selectora que esta permitirá que ahora este separado por dos selectores lo de si puede leer y escribir, estas irán conectadas a nuestra unidad de control que es la que les dará valores para decirles que hace la memoria de datos.
 El otro cambio que sufre es que ahora tendrá 512 espacios en memoria ahora pudiendo almacenar mas datos.
-el código quedaría así: 
+
+Aquí esta como se vería el código:
 
 [Memoria de datos](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/mem.v)
+
+### **Unidad de control**
+En este modulo los cambios que hicimos fueron agregarle mas salidas ya que por nuestro diseño hay varios mux2_1 que necesitan sus selectores que les digan cual dato dejar pasar es aquí donde la unidad de control entra en juego y dependiendo de las instrucciones que sean esta determinara que valores adquieren estos selectores.
+
+Aquí esta como se vería el código:
+
+[Unidad de control]()
+
+### **ALU control**
+Lo único nuevo que se agregar en este modulo fue que agregamos mas instrucciones las cuales fueron el nop, multiplicación y división, a estas les estableceremos que dependiendo del código que venga en funct le va a mandar lo que representa esta operación en el selector de la ALU.
+
+Aquí esta como se vería el código:
+
+[ALU control]()
+
+### **ALU**
+Como hablamos anteriormente se agregaron las instrucciones de nop, multiplicación y división, así que estableceremos que dependiendo del selector de la ALU le diga que operación hacer, la definiremos en un bloque always y para el nop como significa no operation le damos como instrucción que siempre que sea esta sea un 0 la salida, para la división y multiplicación que ya las habíamos manejado con anterioridad se utiliza el " * / " para poderlas definir.
+
+Aquí esta como se vería el código:
+
+[ALU]() 
+ 
 
