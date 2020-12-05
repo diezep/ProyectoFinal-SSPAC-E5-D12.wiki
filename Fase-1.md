@@ -48,7 +48,8 @@ Aquí están los códigos:
 [Mux2_1 [5 bits]](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/muxrdst.v)
 
 
-**Ahora en este apartado irán las nuevos módulos que se implementaron**
+
+## **Ahora en este apartado irán las nuevos módulos que se implementaron**
 
 ### **Memoria de instrucciones**
 Una de la nuevas implementaciones que vamos a hacer en nuestro diseño es la incorporación de la memoria de instrucciones que como su nombre lo dice esta nos permitirá mandar las instrucciones que nuestro diseño va a implementar ya sea una suma con tales números en la dirección tal, esta es la que nos va a decir, pero para esto la memoria de instrucciones tiene características muy importantes, una de ellas es que tiene un ancho de entrada de 8 bits por lo que la memoria ira leyendo por cada dirección 8 bits, pero como nuestras instrucciones son de 32 bits entonces tenemos que hacer uso de la concatenación para que este pueda sacar los 32 bits de instrucción.
@@ -62,7 +63,15 @@ Aquí esta como se vería el código:
 [Memoria de instrucciones]()
 
 ### **Program Counter (PC)**
+Este modulo lo que se va a encargar de hacer es indicarle a la memoria de instrucciones la dirección que se va ejecutar por lo tanto la instrucción, por lo consiguiente este modulo solo va a recibir múltiplos de 4 como valores, por consiguiente debe establecerse que inicie en 0 y por cada x ciclo de reloj este ira cambiando de 4 en 4 para ir pasando de instrucciones, así que esta es la que le permitirá a la instrucción de memoria estar cambiando de dirección, aunque la pregunta aquí es ¿Cómo cambia de 4 en 4?, para eso requerimos del uso de un sumador que será del siguiente que describiremos.
 
+Este modulo tiene 2 entradas, una para el reloj y otra de 32 bits donde recibirá el nuevo valor de la dirección de la instrucción y su salida será de 32 bits también por que es donde se lo dirá a la memoria de instrucciones.
+
+Aquí esta como se vería el código:
+
+[Program Counter]()
+
+ 
 
  
 
