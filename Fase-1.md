@@ -99,14 +99,14 @@ Aquí esta como se vería el código:
 
 Adjunto imagen de lo que se espera que este en banco de registros
  
-imagenxd
+![](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/Images/Resultados%20esperados.png)
 
 Adjunto imagen de como se ve en el banco de registros y en la wave.
 
-imagen
+![](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/Images/Wave%20R.png)
 
 ### **Wave**
 
-imagen 
+![](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/Images/Banco%20de%20registros%20R.png) 
 
 ### **Banco de registros**
