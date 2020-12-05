@@ -95,6 +95,18 @@ En este test bench le estableceremos que el reloj valga 1 y que por cada 5 nanos
 
 Aquí esta como se vería el código:
 
-[Test Bench Datapath R]()
+[Test Bench Datapath R](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/test_datapath.v)
+
+Adjunto imagen de lo que se espera que este en banco de registros
  
- 
+imagenxd
+
+Adjunto imagen de como se ve en el banco de registros y en la wave.
+
+imagen
+
+### **Wave**
+
+imagen 
+
+### **Banco de registros**
