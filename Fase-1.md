@@ -88,7 +88,7 @@ Este modulo solo contiene una entrada que será la del reloj que nos servirá pa
 
 Aquí esta como se vería el código:
 
-[Datapath instrucciones R]()
+[Datapath instrucciones R](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/datapath.v)
 
 
  
