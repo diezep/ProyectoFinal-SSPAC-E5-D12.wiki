@@ -1,6 +1,6 @@
 # Proyecto Final
 ## [Introducción](Introducción)
-* [MIPS](introduccion#mips)
+* [MIPS](Introducción#mips)
 * [Características generales](#características-generales)
 * [Elementos](#elementos)
 * [Set de instrucciones](#set-de-instrucciones)
