@@ -190,7 +190,7 @@ Este modulo no sufrió cambio alguno ya que su función es la misma, va a escrib
 
 Tiene un ancho de palabra de 32 bits y 32 espacios, La entrada donde se escribirán los datos es 32 bits junto con las salidas, las entradas que leera el la dirección 1 y 2, además de la que le va a decir en que dirección se guardara lo que se vaya a escribir es de 5 bits y por ultimo su selector es de 1 bit.
 
-Link de [Banco de registros[32 bits]](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/bank.v) 
+Link de [Banco de registros[32 bits]](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/BR.v) 
 
 Aquí esta como se vería el código:
 ```verilog
