@@ -20,7 +20,3 @@
     * [2.7 Adder](Fase-1#27-adder)
     * [2.8 Datapath Instrucciones R](Fase-1#28-datapath-instrucciones-r)
     * [2.9 TestBench Datapath R](Fase-1#29-testbench-datapath-r)
-
-* ### [Fase 2](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/wiki/Fase-2#tipo-i-y-j)
-  * [Instrucciones tipo I]()
-  * [Instrucciones tipo J]()
