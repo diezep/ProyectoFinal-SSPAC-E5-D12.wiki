@@ -232,7 +232,7 @@ Por lo consiguiente cada instrucción estará divida en 4 direcciones de memoria
 
 Como ya lo hablamos tiene un ancho de palabra de 8 bits la memoria y va a tener 512 espacios para las instrucciones, como por instrucción se utilizan 4 espacios esto significaría a que en total se podrían ejecutar 128 instrucciones, tiene una entrada de 8 bits que será la que nos indicara en que dirección de la entrada se tomara y una salida de 32 bits para las instrucciones ya concatenadas.
 
-Link a [Memoria de instrucciones](https://raw.githubusercontent.com/diezep/ProyectoFinal-SSPAC-E5-D12/main/INSTMEM.v)
+Link a [Memoria de instrucciones](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/INSTMEM.v)
 Aquí esta como se vería el código:
 ```verilog
 module INSTMEM(
@@ -259,7 +259,7 @@ endmodule
 Este modulo lo que se va a encargar de hacer es indicarle a la memoria de instrucciones la dirección que se va ejecutar por lo tanto la instrucción, por lo consiguiente este modulo solo va a recibir múltiplos de 4 como valores, por consiguiente debe establecerse que inicie en 0 y por cada x ciclo de reloj este ira cambiando de 4 en 4 para ir pasando de instrucciones, así que esta es la que le permitirá a la instrucción de memoria estar cambiando de dirección, aunque la pregunta aquí es ¿Cómo cambia de 4 en 4?, para eso requerimos del uso de un sumador que será del siguiente que describiremos.
 
 Este modulo tiene 2 entradas, una para el reloj y otra de 32 bits donde recibirá el nuevo valor de la dirección de la instrucción y su salida será de 32 bits también por que es donde se lo dirá a la memoria de instrucciones.
-Link a [Program Counter](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/pc.v)
+Link a [Program Counter](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/PC.v)
 Aquí esta como se vería el código:
 ```verilog
 module PC(
@@ -290,7 +290,7 @@ endmodule
 Este es el Adder que nos va a permitir que PC vaya aumentando de 4 en 4 ya que lo que va a hacer es recibir en su unica entrada lo que valga PC que por eso definimos que valga 0 desde un inicio para que lo que valga pc sume los 4 que van a estar indicados en el Adder y ahora en la salida del Adder salga el valor de 4 el cual recorrerá hasta un Mux que dependiendo del selector decidirá que dejar pasar y entregar a lo que es la entrada del program counter.
 
 La entrada seria de 32 bits y una salida de 31 bits el cual saldrá siempre como lo hablamos anteriormente la suma de su entrada + 4.
-Link a [Adder PC](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/add.v)
+Link a [Adder PC](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/ADD.v)
 Aquí esta como se vería el código:
 ```verilog
 module ADD(
