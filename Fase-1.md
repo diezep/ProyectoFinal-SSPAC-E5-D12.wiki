@@ -1,4 +1,5 @@
 
+
 ## Tabla de contenido
 * [1. Introducción y objetivos](#1-introducción-y-objetivos)
 * [2. Desarrollo](Fase-1#2-desarrollo)
@@ -21,11 +22,46 @@ El objetivo que queremos cumplir en esta fase es que nuestro diseño pueda hacer
 ## 2. Desarrollo
 
 Primero hablemos de los módulos que ya teníamos hechos pero sufrieron cambios que son casi todos exceptuando el banco de registros.
+### **2.1 Unidad de Control**
+La unidad de control será muy importante en nuestro diseño ya que es ella la que nos va indicar por medio de su entrada el cual recibirá el código de operación de la instrucción que le dará la memoria de instrucciones y esta procederá a tomar en este caso que estamos hablando de instrucciones tipo R, y ahora sabiendo que es una instrucción tipo R este le mandara valores a cada una de sus salidas que estarán conectadas a selectores de multiplexores o de módulos para que nuestro diseño pueda trabajar de la manera que corresponde al tipo de instrucción R.
+En este [link](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/UC.v) se encuentra el archivo alojado.
+```verilog
+module UC(
+	input [5:0]inscod,
+	output reg RegDist,
+	output reg Branch,
+	output reg MemRead,
+	output reg Memtoreg,
+	output reg [2:0]ALUop,
+	output reg MemWrite,
+	output reg ALUsrc,
+	output reg Regwrite
+);
+//Definimos los reg y wires
 
-### **2.1 ALU control**
+always@*
+begin
+	case(inscod) 
+	 6'b000000: 
+		begin
+			RegDist=1;
+			Regwrite=1;
+			MemWrite=0;
+			Memtoreg=0;
+			ALUsrc=0;
+			Branch=0;
+			MemRead=0;
+			ALUop=3'b111;
+		end
+	endcase
+end
+endmodule
+```
+
+### **2.2 ALU control**
 Lo único nuevo que se agregar en este modulo fue que agregamos mas instrucciones las cuales fueron el nop, multiplicación y división, a estas les estableceremos que dependiendo del código que venga en funct le va a mandar lo que representa esta operación en el selector de la ALU.
 
-En este [link](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/aluc.v) se encuentra el archivo alojado.
+En este [link](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/ALUC.v) se encuentra el archivo alojado.
 Aquí esta como se vería el código:
 
 ```verilog
@@ -73,7 +109,7 @@ always @*
 endmodule
 ```
 
-### **2.2 ALU**
+### **2.3 ALU**
 Como hablamos anteriormente se agregaron las instrucciones de nop, multiplicación y división, así que estableceremos que dependiendo del selector de la ALU le diga que operación hacer, la definiremos en un bloque always y para el nop como significa no operation le damos como instrucción que siempre que sea esta sea un 0 la salida, para la división y multiplicación que ya las habíamos manejado con anterioridad se utiliza el " * / " para poderlas definir.
 
 La lista de las instrucciones tipo R que realiza nuestra ALU son:
@@ -83,7 +119,7 @@ La lista de las instrucciones tipo R que realiza nuestra ALU son:
 * Multiplicación
 * SLT
 * NOP 
-En este [link](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/alu.v) se encuentra el archivo alojado.
+En este [link](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/ALU.v) se encuentra el archivo alojado.
 Aquí está como se vería el código:  
 ```verilog
 module ALU(
@@ -124,13 +160,13 @@ end
 endmodule
 ```
  
-### **2.3 Mux2_1**
+### **2.4 Mux2_1**
 En este diseño ocuparemos el uso de 4 multiplexores 2_1 que tres serán de 32 bits sus entradas exceptuando el selector y salidas, y solo uno será con entradas exceptuando al selector nuevamente y salida de 5 bits que este Mux es dependiendo del selector decide que entrada tomar de las 2 instrucciones y le diga al banco de registros donde se guardaran los datos.
 En cuestión de módulos solo usamos 2 que es el de 32bits y 5 ya que aunque sean 3 de 32 bits podemos instanciar este modulo 3 veces para así no tener que hacer otros 2 Mux mas, solo fijándonos bien en que conexiones debería de ir cada cosa.
 
 Aquí están los códigos:
 
-Link de [Mux2_1 [32 bits]](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/mux2_1.v) y de [Mux2_1 [5 bits]](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/muxrdst.v)
+Link de [Mux2_1 [32 bits]](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/MUX2_1.v) y de [Mux2_1 [5 bits]](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/muxrdst.v)
 _Solo se presenta el código de uno porque funcionan de la misma manera.._
 ```verilog
 module MUX2_1(
@@ -149,7 +185,7 @@ begin
 end
 endmodule
 ```
-### 2.4 **Banco de registros**
+### 2.5 **Banco de registros**
 Este modulo no sufrió cambio alguno ya que su función es la misma, va a escribir y leer datos, le va a pasar a la ALU dos números que leerá la dirección en la memoria dependiendo de la instrucción, la dirección en la que se guardara será regulada por un Mux que es el que le dirá que dirección escribir lo que venga del write data que su valor provendrá de otro Mux que le dirá si tomar el resultado de la ALU o un numero de la memoria de datos.
 
 Tiene un ancho de palabra de 32 bits y 32 espacios, La entrada donde se escribirán los datos es 32 bits junto con las salidas, las entradas que leera el la dirección 1 y 2, además de la que le va a decir en que dirección se guardara lo que se vaya a escribir es de 5 bits y por ultimo su selector es de 1 bit.
@@ -189,7 +225,7 @@ endmodule
 
 ## **Ahora en este apartado irán las nuevos módulos que se implementaron**
 
-### 2.5 **Memoria de instrucciones**
+### 2.6 **Memoria de instrucciones**
 Una de la nuevas implementaciones que vamos a hacer en nuestro diseño es la incorporación de la memoria de instrucciones que como su nombre lo dice esta nos permitirá mandar las instrucciones que nuestro diseño va a implementar ya sea una suma con tales números en la dirección tal, esta es la que nos va a decir, pero para esto la memoria de instrucciones tiene características muy importantes, una de ellas es que tiene un ancho de entrada de 8 bits por lo que la memoria ira leyendo por cada dirección 8 bits, pero como nuestras instrucciones son de 32 bits entonces tenemos que hacer uso de la concatenación para que este pueda sacar los 32 bits de instrucción.
 
 Por lo consiguiente cada instrucción estará divida en 4 direcciones de memoria de 8 bits y para poder pasar de 1 instrucción a otra tendremos que hacer uso de otras cosas que se describirán mas adelante, para eso sirve el ciclo fetch.
@@ -224,7 +260,7 @@ end
 endmodule
 ```
 
-### 2.6 **Program Counter (PC)**
+### 2.7 **Program Counter (PC)**
 Este modulo lo que se va a encargar de hacer es indicarle a la memoria de instrucciones la dirección que se va ejecutar por lo tanto la instrucción, por lo consiguiente este modulo solo va a recibir múltiplos de 4 como valores, por consiguiente debe establecerse que inicie en 0 y por cada x ciclo de reloj este ira cambiando de 4 en 4 para ir pasando de instrucciones, así que esta es la que le permitirá a la instrucción de memoria estar cambiando de dirección, aunque la pregunta aquí es ¿Cómo cambia de 4 en 4?, para eso requerimos del uso de un sumador que será del siguiente que describiremos.
 
 Este modulo tiene 2 entradas, una para el reloj y otra de 32 bits donde recibirá el nuevo valor de la dirección de la instrucción y su salida será de 32 bits también por que es donde se lo dirá a la memoria de instrucciones.
@@ -255,7 +291,7 @@ end
 endmodule
 ```
 
-### 2.7 **Adder**
+### 2.8 **Adder**
 Este es el Adder que nos va a permitir que PC vaya aumentando de 4 en 4 ya que lo que va a hacer es recibir en su unica entrada lo que valga PC que por eso definimos que valga 0 desde un inicio para que lo que valga pc sume los 4 que van a estar indicados en el Adder y ahora en la salida del Adder salga el valor de 4 el cual recorrerá hasta un Mux que dependiendo del selector decidirá que dejar pasar y entregar a lo que es la entrada del program counter.
 
 La entrada seria de 32 bits y una salida de 31 bits el cual saldrá siempre como lo hablamos anteriormente la suma de su entrada + 4.
@@ -274,7 +310,7 @@ end
 endmodule
 ```
 
-### 2.8 **Datapath instrucciones R**
+### 2.9 **Datapath instrucciones R**
 En este apartado no tiene mucho misterio solo unimos por instancias todos los módulos en sus respectivas conexiones, utilizando una gran cantidad de cables con sus buses respectivos del que se fueran a conectar, para así que todo funcione a la perfección, cabe recalcar que instanciamos también módulos que todavía no se usan para este tipo de instrucciones pero que en la siguiente fase los describiremos mas a detalle.
 
 Este modulo solo contiene una entrada que será la del reloj que nos servirá para verificar el funcionamiento de todo en el test bench.
@@ -422,7 +458,7 @@ addsl2 AdderSL2(
 endmodule
 ```
 
-### **2.9 TestBench Datapath R**
+### **2.10 TestBench Datapath R**
 En este test bench le estableceremos que el reloj valga 1 y que por cada 5 nanosegundos este valga 0 contralando el flujo de las instrucciones de nuestro diseño, además de que los valores que utilizaremos para el banco de registros y las instrucciones que adquirirá la memoria de instrucciones serán leídos por un $readmemb que se encargara de leer lo que esta introducidos en esos archivos y los mandara a la memoria del banco de registros y de la memoria de instrucciones.
 Link a [Test Bench Datapath R](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/test_datapath.v)
 
