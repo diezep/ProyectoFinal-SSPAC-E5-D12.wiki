@@ -11,7 +11,7 @@
 ### [Fase 1](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/wiki/Fase-1)
   * [1. Introducción y objetivos](Fase-1#1-introducción-y-objetivos)
   * [2. Desarrollo](Fase-1#2-desarrollo)
-    * [2.1 ALU Control](Fase-1#21-alu-control)
+    * [2.1 ALU Control](Fase-1#21-unidad-de-control)
     * [2.2 ALU](Fase-1#22-alu)
     * [2.3 MUX 2-1](Fase-1#23-mux2_1)
     * [2.4 Banco de registros](Fase-1#24-banco-de-registros)
