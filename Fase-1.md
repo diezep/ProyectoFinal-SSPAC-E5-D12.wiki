@@ -231,32 +231,27 @@ Una de la nuevas implementaciones que vamos a hacer en nuestro diseño es la inc
 Por lo consiguiente cada instrucción estará divida en 4 direcciones de memoria de 8 bits y para poder pasar de 1 instrucción a otra tendremos que hacer uso de otras cosas que se describirán mas adelante, para eso sirve el ciclo fetch.
 
 Como ya lo hablamos tiene un ancho de palabra de 8 bits la memoria y va a tener 512 espacios para las instrucciones, como por instrucción se utilizan 4 espacios esto significaría a que en total se podrían ejecutar 128 instrucciones, tiene una entrada de 8 bits que será la que nos indicara en que dirección de la entrada se tomara y una salida de 32 bits para las instrucciones ya concatenadas.
-Link a [Memoria de instrucciones](https://raw.githubusercontent.com/diezep/ProyectoFinal-SSPAC-E5-D12/main/mem.v)
+
+Link a [Memoria de instrucciones](https://raw.githubusercontent.com/diezep/ProyectoFinal-SSPAC-E5-D12/main/INSTMEM.v)
 Aquí esta como se vería el código:
 ```verilog
-module MEM(
-    input [31:0]dati,
-    input memwrite,
-    input memread,
-    input [31:0]dir,
-    output reg [31:0]dato
+module INSTMEM(
+input[31:0]readA,
+output reg [31:0]instruction
+
 );
 
-    reg [31:0]memo[0:511];
+reg [7:0]Imem[0:511];
 
-
-always @*
-begin
-    if(memwrite==1)
-    begin
-        memo[dir]=dati;
-    end
-
-    if(memread==1)
-    begin
-        dato=memo[dir];
-    end
-end
+always@*
+	begin
+		instruction={
+			Imem[readA],
+			Imem[readA+1],
+			Imem[readA+2],
+			Imem[readA+3]};
+	end
+	
 endmodule
 ```
 
