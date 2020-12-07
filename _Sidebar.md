@@ -8,7 +8,7 @@
 ## [Objetivos](Objetivos)
 
 ## Desarrollo
-### [Fase 1](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/wiki/Fase-1#desarrollo)
+### [Fase 1](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/wiki/Fase-1)
   * [1. Introducción y objetivos](Fase-1#1-introducción-y-objetivos)
   * [2. Desarrollo](Fase-1#2-desarrollo)
     * [2.1 ALU Control](Fase-1#21-alu-control)
