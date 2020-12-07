@@ -1,7 +1,7 @@
 
 ## Tabla de contenido
 * [1. Introducción y objetivos](#1-introducción-y-objetivos)
-* [2. Desarrollo](#2-desarrollo)
+* [2. Desarrollo](Fase-1#2-desarrollo)
   * [2.1 ALU Control](#21-alu-control)
   * [2.2 ALU](#22-alu)
   * [2.3 MUX 2-1](#23-mux2_1)
