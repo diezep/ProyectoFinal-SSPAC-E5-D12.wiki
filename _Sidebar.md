@@ -7,7 +7,7 @@
 * [Formatos de instrucciones](Introducción#formatos-de-instrucciones)
 ## [Objetivos](Objetivos)
 
-## [Desarrollo](Desarrollo)
+## Desarrollo
 ### [Fase 1](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/wiki/Fase-1#desarrollo)
   * [1. Introducción y objetivos](Fase-1#1-introducción-y-objetivos)
   * [2. Desarrollo](Fase-1#2-desarrollo)
