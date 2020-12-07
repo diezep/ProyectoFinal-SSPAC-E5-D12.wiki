@@ -24,6 +24,7 @@ El objetivo que queremos cumplir en esta fase es que nuestro diseño pueda hacer
 Primero hablemos de los módulos que ya teníamos hechos pero sufrieron cambios que son casi todos exceptuando el banco de registros.
 ### **2.1 Unidad de Control**
 La unidad de control será muy importante en nuestro diseño ya que es ella la que nos va indicar por medio de su entrada el cual recibirá el código de operación de la instrucción que le dará la memoria de instrucciones y esta procederá a tomar en este caso que estamos hablando de instrucciones tipo R, y ahora sabiendo que es una instrucción tipo R este le mandara valores a cada una de sus salidas que estarán conectadas a selectores de multiplexores o de módulos para que nuestro diseño pueda trabajar de la manera que corresponde al tipo de instrucción R.
+
 En este [link](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/UC.v) se encuentra el archivo alojado.
 ```verilog
 module UC(
