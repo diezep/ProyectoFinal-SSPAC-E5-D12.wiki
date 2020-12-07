@@ -311,7 +311,7 @@ En este apartado no tiene mucho misterio solo unimos por instancias todos los m�
 
 Este modulo solo contiene una entrada que será la del reloj que nos servirá para verificar el funcionamiento de todo en el test bench.
 
-Link a [Datapath instrucciones R](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/datapath.v)
+Link a [Datapath instrucciones R](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/DATAPATH.v)
 Aquí esta como se vería el código:
 ```verilog
 module DATAPATH(
