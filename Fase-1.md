@@ -2,15 +2,16 @@
 ## Tabla de contenido
 * [1. Introducción y objetivos](#1-introducción-y-objetivos)
 * [2. Desarrollo](Fase-1#2-desarrollo)
-  * [2.1 ALU Control](#21-alu-control)
-  * [2.2 ALU](#22-alu)
-  * [2.3 MUX 2-1](#23-mux2_1)
-  * [2.4 Banco de registros](#24-banco-de-registros)
-  * [2.5 Memoria de instrucciones](#25-memoria-de-instrucciones)
-  * [2.6 Program Counter (PC)](#26-program-counter-pc)
-  * [2.7 Adder](#27-adder)
-  * [2.8 Datapath Instrucciones R](#28-datapath-instrucciones-r)
-  * [2.9 TestBench Datapath R](#29-testbench-datapath-r)
+  * [2.1 Unidad de Control](#21-Unidad-de-Control)
+  * [2.2 ALU Control](#22-alu-control)
+  * [2.3 ALU](#23-alu)
+  * [2.4 MUX 2-1](#24-mux2_1)
+  * [2.5 Banco de registros](#25-banco-de-registros)
+  * [2.6 Memoria de instrucciones](#26-memoria-de-instrucciones)
+  * [2.7 Program Counter (PC)](#27-program-counter-pc)
+  * [2.8 Adder](#28-adder)
+  * [2.9 Datapath Instrucciones R](#29-datapath-instrucciones-r)
+  * [2.10 TestBench Datapath R](#210-testbench-datapath-r)
 ##  **1. Introducción y objetivos**
 
 El objetivo que queremos cumplir en esta fase es que nuestro diseño pueda hacer las instrucciones tipo R que queremos, para ello tuvimos que agregar varias cosas a nuestro diseño que fueron muy importantes, algunas no se utilizan todavía por lo de que son algunas para otro tipo de instrucción pero aun así fuimos conectándolas por el escaso de tiempo que tenemos por el fin de semestre y además por que para hacer el diseño e irnos guiando usamos la imagen que la mostraremos a continuación, ya que esto nos ayuda para intuirnos que módulos nuevos íbamos a realizar, que cambios iban a sufrir algunas cosas de nuestro diseño con el que iniciamos, ya que algunos módulos ya los teníamos por practicas pasadas pero para esta fase ocuparon algunas cambios, las conexiones, funcionamiento como tal del programa para todo esto nos ayudo.
