@@ -24,6 +24,14 @@ Aqui esta el codigo:
 
 [Adder SL2](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/addsl2.v)
 
+### **Sign Extend**
+Aumenta el valor de bits que recibe su módulo que además conserva el signo (positivo/negativo) del número correspondiente así como su valor en binario. Añadiendo del lado más significativo del número una cantidad de bits de acuerdo al signo designado.
+
+Aqui esta el codigo:
+
+[Sign Extend]()
+
+
 ### **Buffers**
 Módulo principalmente regulador de la constancia de subida y bajada de bits para el
 flujo de datos dentro de toda nuestra Arquitectura principalmente llamado ciclo de
