@@ -119,6 +119,8 @@ Aquí esta el código:
 ![](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/Images/R1.png)
 ### **Resultados Fase 1 pero con buffers implementados**
 
+---------------------------------------------------------------------------------------------------------
+
 ### **Resultados Test Fase 2**
 ![](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/Images/r2.png)
 ### **Banco de registros**
