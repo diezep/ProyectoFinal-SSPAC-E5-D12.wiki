@@ -55,6 +55,8 @@ Aquí están los codigos:
 
 [Memoria Write Back](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/MEM_WB.v)
 
+### **Módulos que se modificaron:**
+
 ### **Unidad de control** 
 La unidad de control será muy importante en nuestro diseño ya que es ella la que nos va indicar por medio de su entrada el cual recibirá el código de operación de la instrucción que le dará la memoria de instrucciones y esta procederá a tomar en este caso que estamos hablando de instrucciones tipo R, y ahora sabiendo que es una instrucción tipo R este le mandara valores a cada una de sus salidas que estarán conectadas a selectores de multiplexores o de módulos para que nuestro diseño pueda trabajar de la manera que corresponde al tipo de instrucción R.
 ### (NEW)
@@ -117,6 +119,7 @@ Aquí esta el código:
 ![](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/Images/R1.png)
 ### **Resultados Fase 1 pero con buffers implementados**
 
+### **Resultados Test Fase 2**
 ![](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/Images/r2.png)
 ### **Banco de registros**
 
