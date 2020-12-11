@@ -11,16 +11,18 @@ Módulo designado elaborar un corrimiento de 2 bits en la que se establecen una
 entrada y una salida, la cual el valor de la entrada es el que recibe este corrimiento
 de bits guardándose en la salida.
 
-Aqui esta el codigo:
+Aqui estan los codigos:
 
-[SL2]()
+[SL2](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/SL2.v)
+
+[SL2 J](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/SL2J.V)
 
 ### **Adder by shift left**
 Realiza una Operación de tipo adición para la el valor resultante del shift left esto con la finalidad de que si se cumple las condiciones de una instrucción branch, este resultado va a pasar a través de un mux que se dirigirá al pc haciendo un salto de instrucción.
 
 Aqui esta el codigo:
 
-[Adder SL2]()
+[Adder SL2](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/addsl2.v)
 
 ### **Buffers**
 Módulo principalmente regulador de la constancia de subida y bajada de bits para el
@@ -37,13 +39,13 @@ instrucciones en 5 ciclos de reloj
 
 Aquí están los codigos:
 
-[Instruction Fetch]()
+[Instruction Fetch](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/IF_ID.v)
 
-[Instruction Decoder]()
+[Instruction Decoder](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/ID_EX.v)
 
-[Execution]()
+[Execution](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/EX_MEM.v)
 
-[Memoria Write Back]()
+[Memoria Write Back](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/MEM_WB.v)
 
 ### **Unidad de control** 
 La unidad de control será muy importante en nuestro diseño ya que es ella la que nos va indicar por medio de su entrada el cual recibirá el código de operación de la instrucción que le dará la memoria de instrucciones y esta procederá a tomar en este caso que estamos hablando de instrucciones tipo R, y ahora sabiendo que es una instrucción tipo R este le mandara valores a cada una de sus salidas que estarán conectadas a selectores de multiplexores o de módulos para que nuestro diseño pueda trabajar de la manera que corresponde al tipo de instrucción R.
@@ -52,7 +54,7 @@ En esta nueva fase se agregaron instrucciones de tipo I y J por lo tanto se requ
 
 Aqui esta el codigo:
 
-[Unidad de control]()
+[Unidad de control](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/UC.v)
 
 ### **ALU Control**
 Lo único nuevo que se agregó en este módulo fue que agregamos más instrucciones las cuales fueron el nop, multiplicación y división, a estas les estableceremos que dependiendo del código que venga en funct le va a mandar lo que representa esta operación en el selector de la ALU.
@@ -61,7 +63,7 @@ Debido a las implementaciones de instrucciones tipo I estas se establecerán de 
 
 Aqui esta el codigo:
 
-[ALU Control]()
+[ALU Control](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/ALUC.v)
 
 ### **ALU**
 Como hablamos anteriormente se agregaron las instrucciones de nop, multiplicación y división, así que estableceremos que dependiendo del selector de la ALU le diga qué operación hacer, la definiremos en un bloque always y para el nop como significa no operation le damos como instrucción que siempre que sea esta sea un 0 la salida, para la división y multiplicación que ya las habíamos manejado con anterioridad se utiliza el " * / " para poderlas definir.
@@ -91,7 +93,7 @@ En la ALU se implementó solo la operación XOR y consecuente a esto se aumentó
 
 Aquí esta el código:
 
-[ALU]()
+[ALU](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/ALU.v)
 
 ### **Datapath Completo**
 Este datapath viene a representar nuestro producto final resultado de trabajar durante una semana y 2 fases. Este trabaja con instrucciones igual que el datapath R, en el formato utilizado en MIPS32 y a diferencia de el datapath R, se desarrolla bajo instrucciones de tipo J y I además de R. Se han integrado como se menciona anteriormente, los buffers que ayudan en la sincronización del flujo de datos dentro del datapath.
