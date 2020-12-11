@@ -4,6 +4,8 @@ importantes en nuestro datapath, buffers que nos permitirán el flujo
 de datos de manera correcta y lo que son la implementación en
 nuestro diseño para que pueda realizar instrucciones tipo I y tipo J.
 
+# **Desarrollo:**
+
 ### **Nuevos módulos que se implementaron:**
 
 ### **Shift left 2**
