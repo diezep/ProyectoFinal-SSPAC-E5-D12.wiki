@@ -29,7 +29,7 @@ Aumenta el valor de bits que recibe su módulo que además conserva el signo (po
 
 Aqui esta el codigo:
 
-[Sign Extend]()
+[Sign Extend](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/SIGNEXTEND.v)
 
 
 ### **Buffers**
@@ -108,10 +108,17 @@ Este datapath viene a representar nuestro producto final resultado de trabajar d
 
 Aquí esta el código:
 
-[Datapath Completo]()
+[Datapath Completo](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/DATAPATH_COMPLETE.v)
 
 ### **Resultados esperados**
-imagenes
+![](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/Images/RE.png)
 
 ### **Resultados obtenidos**
-imagenes
+![](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/Images/R1.png)
+### **Resultados Fase 1 pero con buffers implementados**
+
+![](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/Images/r2.png)
+### **Banco de registros**
+
+![](https://github.com/diezep/ProyectoFinal-SSPAC-E5-D12/blob/main/Images/R3.png)
+### **Memoria de datos**
